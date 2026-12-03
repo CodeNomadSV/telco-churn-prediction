@@ -1,0 +1,40 @@
+{
+  "customers": 7043,
+  "split_sizes": {
+    "train": 4225,
+    "validation": 1409,
+    "test": 1409
+  },
+  "validation_average_precision": {
+    "baseline": 0.2654364797728886,
+    "logistic_regression": 0.6423693762805338,
+    "random_forest": 0.6352949563921986
+  },
+  "selected_model": "logistic_regression",
+  "validation_f1_threshold": 0.38474040749148575,
+  "test": {
+    "churn_rate": 0.2654364797728886,
+    "average_precision": 0.6342348696748427,
+    "roc_auc": 0.8428530832622904,
+    "precision": 0.5663716814159292,
+    "recall": 0.6844919786096256,
+    "f1": 0.6198547215496368,
+    "confusion_matrix": [
+      [
+        839,
+        196
+      ],
+      [
+        118,
+        256
+      ]
+    ],
+    "top_20_percent": {
+      "customers_contacted": 281,
+      "churners_found": 190,
+      "precision": 0.6761565836298933,
+      "recall": 0.5080213903743316,
+      "lift_over_random": 2.5473385730869507
+    }
+  }
+}
