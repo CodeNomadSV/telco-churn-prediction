@@ -48,7 +48,3 @@ py -3.12 -m venv .venv
 The last command demonstrates batch scoring with the sample CSV. For new customers, supply a CSV with the same feature columns. Both `Churn` and `customerID` are optional at scoring time. The output includes the churn score and a flag based on the validation F1 threshold. Load serialized models only from trusted sources.
 
 The training script writes the model, metrics and chart to `artifacts/`. The checked-in `reports/` folder contains the evaluated results.
-
-## بازتولید و توضیح برای مصاحبه
-
-با دستورهای بالا داده را دانلود کن، مدل را آموزش بده و خروجی `artifacts/predictions.csv` را باز کن. برای توضیح پروژه از این سؤال شروع کن که «اگر تیم نگهداشت فقط بتواند با ۲۰٪ مشترک‌ها تماس بگیرد، مدل چه کمکی می‌کند؟» فرق بین Recall در آستانهٔ انتخاب‌شده و Recall در سناریوی ظرفیت ۲۰٪ را با اعداد جدول توضیح بده. اولی از یک آستانهٔ ثابت استفاده می‌کند و دومی از رتبه‌بندی امتیازها.
